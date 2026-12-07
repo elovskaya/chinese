@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Уроки китайского</title>
+<meta name="claude:search" content="Оглавление интерактивных уроков китайского языка 我的中文课 по учебнику «Открывая Китай». Разделы: уроки по учебнику, домашние задания и рабочая тетрадь, у каждого урока карточка со ссылкой. Синяя шапка и светлые карточки.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -17,6 +18,14 @@ h1 rt{font-family:"Golos Text",sans-serif;font-size:.3em;color:#ffd98a}
 header p{margin:10px 0 0;font-size:18px;opacity:.9}
 main{padding:24px max(5vw,16px) 48px}
 h2{font-size:22px;margin:24px 0 10px}
+h2.part{font-size:28px;margin:36px 0 6px;padding-top:8px;border-top:2px solid var(--line)}
+section:first-of-type h2.part{border-top:0;margin-top:12px}
+h3{font-size:18px;margin:14px 0 6px;color:var(--mut);font-weight:600}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:6px;flex-wrap:wrap;padding:10px 0;background:var(--bg)}
+.tabs a{padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.tabs a:hover{border-color:var(--ink)}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+.empty{padding:18px;border:1px dashed var(--line);border-radius:14px;color:var(--mut);background:var(--card)}
 a.lesson{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:16px 18px;margin:10px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}
 a.lesson:hover,a.lesson:focus-visible{border-color:var(--ink);transform:translateY(-1px);outline:none}
 .n{min-width:40px;padding:0 6px;height:40px;border-radius:10px;background:var(--acc);color:#0f2350;display:grid;place-items:center;font-weight:700}
@@ -33,19 +42,42 @@ a.lesson:hover,a.lesson:focus-visible{border-color:var(--ink);transform:translat
   <p>Мои уроки китайского · «Открывая Китай», 11 класс</p>
 </div></header>
 <main><div class="wrap">
-  <h2>Раздел 2 · 我喜欢下雪天！</h2>
-  <a class="lesson" href="razdel2-urok1.html">
-    <span class="n">1</span>
-    <span><span class="t">我喜欢下雪天！</span><br><span class="d">Урок 1 · Погода, времена года и одежда · с. 28–31</span></span>
-    <span class="go">Открыть →</span>
-  </a>
-  <h2>Домашние задания</h2>
-  <a class="lesson" href="dz-razdel1-perevod.html">
-    <span class="n">ДЗ</span>
-    <span><span class="t">翻译</span><br><span class="d">Раздел 1 · Перевод: 得, топик — комментарий, 了, 一……就……</span></span>
-    <span class="go">Открыть →</span>
-  </a>
-  <p class="small">Новые уроки будут появляться в этом списке.</p>
+  <nav class="tabs" aria-label="Разделы"><a href="#uchebnik">Учебник</a><a href="#dz">Домашние задания</a><a href="#tetrad">Рабочая тетрадь</a></nav>
+
+  <section id="uchebnik">
+    <h2 class="part">Учебник</h2>
+    <h3>Раздел 2 · 我喜欢下雪天！</h3>
+    <a class="lesson" href="razdel2-urok1.html">
+      <span class="n">1</span>
+      <span><span class="t">我喜欢下雪天！</span><br><span class="d">Урок 1 · Погода, времена года и одежда · с. 28–30</span></span>
+      <span class="go">Открыть →</span>
+    </a>
+    <a class="lesson" href="razdel2-urok2.html">
+      <span class="n">2</span>
+      <span><span class="t">天气预报</span><br><span class="d">Урок 2 · Прогноз погоды; 和…一样, 比/没有, 要/会 · с. 31–33</span></span>
+      <span class="go">Открыть →</span>
+    </a>
+    <a class="lesson" href="razdel2-urok3.html">
+      <span class="n">3</span>
+      <span><span class="t">你那里的天气怎么样？</span><br><span class="d">Урок 3 · Практика речи, иероглифика, повторение · с. 34–36</span></span>
+      <span class="go">Открыть →</span>
+    </a>
+  </section>
+
+  <section id="dz">
+    <h2 class="part">Домашние задания</h2>
+    <a class="lesson" href="dz-razdel1-perevod.html">
+      <span class="n">ДЗ</span>
+      <span><span class="t">翻译</span><br><span class="d">Раздел 1 · Перевод: 得, топик — комментарий, 了, 一……就……</span></span>
+      <span class="go">Открыть →</span>
+    </a>
+  </section>
+
+  <section id="tetrad">
+    <h2 class="part">Рабочая тетрадь</h2>
+    <p class="empty">Здесь появятся задания из рабочей тетради.</p>
+  </section>
+
   <p class="small" style="margin-top:40px;text-align:center;letter-spacing:.06em">made by elovskaya</p>
 </div></main>
 </body>
